@@ -1,0 +1,25 @@
+{
+  "name": "katie-cakes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "gh-pages -d ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nurihq/katie-cakes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nurihq/katie-cakes/issues"
+  },
+  "homepage": "https://github.com/nurihq/katie-cakes#readme",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
